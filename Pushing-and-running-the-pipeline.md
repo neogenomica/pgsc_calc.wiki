@@ -13,6 +13,7 @@ $ neotools start-run 7849305 s3://path/to/bucket/ pgsc_calc_wf-test --parameters
 # Example
 $ neotools start-run 7849305 s3://healthomics-simple-test-healthomicstestckaoutput76-kojrhjfch9hb/ pgsc_calc_wf-test --parameters /Users/gcarvalhoneto/Documents/neogenomica/pgsc_calc/parameter-input.json --role-arn arn:aws:iam::767397884316:role/neogenomica.omics
 ```
+- An example of RunID finished: [2965943](https://us-east-1.console.aws.amazon.com/omics/home#/runs/2965943)
 - An example of JSON for PGSC_CALC run is `s3://bioinfo-resources/prs-resources/assets/pgscalc_input_NA12878.json`, also present in the repository root directory.
 ```json
 [
