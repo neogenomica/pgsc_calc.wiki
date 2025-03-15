@@ -1,15 +1,16 @@
 # Create the pipeline
 ```bash
-$ neotools create-workflow {path}/nf-cnv-dna-germline/nf-cnv-target-dna-germline nf-cnv-target-dna-germline --omics-parameters-definition {path}/nf-cnv-dna-germline/parameters.json --version 0.0.0 --description "WES CNV germline vcf test"
+$ neotools create-workflow {path}/pgsc_calc pgsc_calc_wf --omics-parameters-definition {path}/pgsc_calc/parameters.json --version 0.0.0 --description "Description"
 
 # Example
-$ neotools create-workflow /Users/gcarvalhoneto/Documents/neogenomica/pipelines/nf-cnv-dna-germline/nf-cnv-target-dna-germline nf-cnv-target-dna-germline --omics-parameters-definition /Users/gcarvalhoneto/Documents/neogenomica/pipelines/nf-cnv-dna-germline/parameters.json --version 0.0.0 --description "WES CNV germline vcf test"
+$ neotools create-workflow /Users/gcarvalhoneto/Documents/neogenomica/pgsc_calc pgsc_calc_wf --omics-parameters-definition /Users/gcarvalhoneto/Documents/neogenomica/pgsc_calc/parameter-description-simple.json --version 1.0.1 --description "https://github.com/PGScatalog/pgsc_calc"
 ```
 
 # Start the pipeline
 ```bash
-$ neotools start-run 7446418 s3://healthomics-simple-test-healthomicstestckaoutput76-kojrhjfch9hb/ nf-risk-pgs_NA12878 --parameters {path}/nf-risk-pgs/run_parameters.json --role-arn arn:aws:iam::767397884316:role/neogenomica.omics
+$ neotools start-run 7849305 s3://path/to/bucket/ pgsc_calc_wf-test --parameters {path}/pgsc_calc/parameter-input.json --role-arn arn:aws:iam::767397884316:role/neogenomica.omics
 
 # Example
-$ neotools start-run 7446418 s3://healthomics-simple-test-healthomicstestckaoutput76-kojrhjfch9hb/ nf-risk-pgs_NA12878 --parameters /Users/gcarvalhoneto/Documents/neogenomica/pipelines/nf-risk-pgs/run_parameters.json --role-arn arn:aws:iam::767397884316:role/neogenomica.omics
+$ neotools start-run 7849305 s3://healthomics-simple-test-healthomicstestckaoutput76-kojrhjfch9hb/ pgsc_calc_wf-test --parameters /Users/gcarvalhoneto/Documents/neogenomica/pgsc_calc/parameter-input.json --role-arn arn:aws:iam::767397884316:role/neogenomica.omics
+
 ```
