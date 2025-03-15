@@ -12,5 +12,19 @@ $ neotools start-run 7849305 s3://path/to/bucket/ pgsc_calc_wf-test --parameters
 
 # Example
 $ neotools start-run 7849305 s3://healthomics-simple-test-healthomicstestckaoutput76-kojrhjfch9hb/ pgsc_calc_wf-test --parameters /Users/gcarvalhoneto/Documents/neogenomica/pgsc_calc/parameter-input.json --role-arn arn:aws:iam::767397884316:role/neogenomica.omics
+```
 
+## An example of JSON for PGSC_CALC run is `s3://bioinfo-resources/prs-resources/assets/pgscalc_input_NA12878.json`, also present in the repository root directory.
+```json
+[
+    {
+        "pheno": "s3://bioinfo-resources/prs-resources/assets/pgs_input_NA12878.fam",
+        "vcf_import_dosage": false,
+        "variants": "s3://bioinfo-resources/prs-resources/assets/pgs_input_NA12878.bim",
+        "geno": "s3://bioinfo-resources/prs-resources/assets/pgs_input_NA12878.bed",
+        "sampleset": "NA12878",
+        "chrom": null,
+        "format": "bfile"
+    }
+]
 ```
